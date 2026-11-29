@@ -1,0 +1,22 @@
+body{
+    background-color: aquamarine;
+    text-align: center;
+}
+h1{
+   font-size: 5em;
+}
+
+@media (max-width: 800px){
+    body{
+        background-color: cornflowerblue;
+}
+}
+
+@media (max-width: 600px){
+    body{
+        background-color: brown
+        h1{
+            color: ghostwhite;
+}
+}
+}

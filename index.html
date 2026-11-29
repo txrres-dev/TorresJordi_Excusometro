@@ -1,111 +1,299 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema experimental para analizar excusas académicas de dudosa credibilidad">
-    <meta name="keywords" content="excusas, estudiantes, detector, excusómetro">
-    <title>Excusómetro Molón</title>
+    <meta name="description" content="El Excusómetro de Magos: centro de investigación de excusas académicas.">
+    <meta name="keywords" content="excusas, estudiantes, tecnología, excusómetro">
+    <title>Excusómetro de Magos | Academia Secreta</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
-    <header>
-        <p>ACADEMIA DEL ENGAÑO PROFESIONAL</p>
-        <h1>EXCUSÓMETRO DE MAGOS</h1>
-        <p>Magia aplicada a poner excusas en orden.</p>
+    <header class="cabecera">
+        <div class="cabecera-contenido">
+            <p class="subtitulo">ACADEMIA DEL ENGAÑO PROFESIONAL</p>
+            <h1>EXCUSÓMETRO <span>DE MAGOS</span></h1>
+            <p class="descripcion">Magia aplicada a poner excusas en orden.</p>
+
+            <div class="estado-online">
+                <span class="punto"></span>
+                SISTEMA OPERATIVO
+            </div>
+        </div>
     </header>
 
-    <nav>
-        <a href="#que-hacemos">Qué hacemos?</a>
-        <a href="#archivo">Archivo</a>
+    <nav class="navegacion">
+        <a href="#que-hacemos">Inicio</a>
+        <a href="#archivo">Expedientes</a>
         <a href="#protocolo">Protocolo</a>
+        <a href="#registro">Registrar excusa</a>
         <a href="#estado">Estado</a>
     </nav>
 
     <main>
 
-        <section id="que-hacemos">
-            <h2>¿Qué hacemos aquí?</h2>
+        <!-- PRESENTACIÓN -->
+        <section id="que-hacemos" class="presentacion">
 
-            <p>
-                Ayumos a crear excusas académicas mediante tecnología de dudosa fiabilidad,
-                criterios discutibles y una cantidad preocupante de café.
-            </p>
+            <div class="presentacion-texto">
+                <p class="etiqueta">CENTRO DE INVESTIGACIÓN ACADÉMICA</p>
 
-            <p>
-                Nuestro objetivo es determinar si una excusa es razonable, sospechosa
-                o directamente patrimonio cultural del aula.
-            </p>
+                <h2>La verdad está ahí fuera... o quizás no.</h2>
+
+                <p>
+                    Ayudamos a analizar excusas académicas mediante
+                    tecnología de dudosa fiabilidad, criterios discutibles
+                    y una cantidad preocupante de café.
+                </p>
+
+                <p>
+                    Nuestro objetivo es determinar si una excusa es
+                    razonable, sospechosa o directamente patrimonio
+                    cultural del aula.
+                </p>
+
+                <a href="#archivo" class="boton">EXPLORAR EXPEDIENTES</a>
+            </div>
+
+            <figure class="imagen-principal">
+                <img src="imagenes/primera%20foto.jpeg"
+                     alt="Laboratorio tecnológico del Excusómetro">
+                <figcaption>Laboratorio central del Excusómetro</figcaption>
+            </figure>
+
         </section>
 
-        <section id="archivo">
+
+        <!-- ARCHIVO DE CASOS -->
+        <section id="archivo" class="archivo">
+
+            <p class="etiqueta">BASE DE DATOS // 001-003</p>
             <h2>Archivo de grandes clásicos</h2>
 
-            <p>
-                Después de años de investigación de campo, estas son algunas de las
-                especies más frecuentes:
+            <p class="introduccion">
+                Después de años de investigación, presentamos tres de las
+                excusas más utilizadas por estudiantes.
             </p>
 
-            <article class="excusa">
-                <h3>Yo juraría que lo había subido</h3>
-                <p>Excusa habitual cuando el archivo no aparece </p>
-            </article>
-            <article class="excusa">
-                <h3>En mi ordenador sí funcionaba</h3>
-                <p>Una de las grandes aportaciones de la infomática</p>
-            </article>
-            <article class="excusa">
-                <h3>GitHub estaba raro</h3>
-                <p>Diagnóstico técnico ampliamente utilizado </p>
-            </article>
+            <div class="rejilla-excusas">
 
-            <!-- <ul>
-                <li>“Yo juraría que lo había subido.”</li>
-                <li>“En mi ordenador sí funcionaba.”</li>
-                <li>“GitHub estaba raro.”</li>
-                <li>“Pensaba que era para la semana que viene.”</li>
-                <li>“Lo tenía hecho, pero no encuentro el archivo.”</li>
-            </ul> -->
+                <article class="tarjeta-excusa">
+                    <span class="numero">EXP. 001</span>
+
+                    <figure>
+                        <img src="imagenes/segunda%20foto.jpeg"
+                             alt="Ordenador utilizado para realizar un trabajo académico">
+                        <figcaption>Expediente de entrega</figcaption>
+                    </figure>
+
+                    <h3>Yo juraría que lo había subido</h3>
+
+                    <p>
+                        Excusa habitual cuando el archivo desaparece
+                        misteriosamente justo antes de la entrega.
+                    </p>
+
+                    <span class="nivel">CREDIBILIDAD: 32%</span>
+                </article>
+
+
+                <article class="tarjeta-excusa">
+                    <span class="numero">EXP. 002</span>
+
+                    <figure>
+                        <img src="imagenes/tercera%20foto.jpeg"
+                             alt="Pantalla de ordenador con problemas informáticos">
+                        <figcaption>Expediente tecnológico</figcaption>
+                    </figure>
+
+                    <h3>En mi ordenador sí funcionaba</h3>
+
+                    <p>
+                        Una de las grandes aportaciones de la informática
+                        moderna a la historia de las excusas.
+                    </p>
+
+                    <span class="nivel">CREDIBILIDAD: 67%</span>
+
+                    <a href="paginas/expediente.html" class="enlace">
+                        CONSULTAR EXPEDIENTE COMPLETO →
+                    </a>
+                </article>
+
+
+                <article class="tarjeta-excusa">
+                    <span class="numero">EXP. 003</span>
+
+                    <figure>
+                        <img src="imagenes/cuarta%20foto.jpeg"
+                             alt="Pantalla con código de programación">
+                        <figcaption>Expediente digital</figcaption>
+                    </figure>
+
+                    <h3>GitHub estaba raro</h3>
+
+                    <p>
+                        Diagnóstico técnico ampliamente utilizado
+                        cuando el repositorio no coopera.
+                    </p>
+
+                    <span class="nivel">CREDIBILIDAD: 15%</span>
+                </article>
+
+            </div>
         </section>
 
-        <section id="protocolo">
+
+        <!-- PROTOCOLO -->
+        <section id="protocolo" class="protocolo">
+
+            <p class="etiqueta">PROCEDIMIENTO INTERNO</p>
             <h2>Protocolo oficial de análisis</h2>
 
             <p>
-                Toda excusa que entra en nuestras instalaciones pasa por un
-                procedimiento extremadamente riguroso:
+                Toda excusa que entra en nuestras instalaciones pasa
+                por un procedimiento extremadamente riguroso.
             </p>
 
-            <ol>
+            <ol class="lista-protocolo">
                 <li>Escuchar la excusa manteniendo una expresión neutral.</li>
-                <li>Comprobar si contiene las palabras “GitHub”, “wifi” o “se borró”.</li>
+                <li>Comprobar si contiene palabras como GitHub, wifi o se borró.</li>
                 <li>Evaluar el nivel de dramatismo.</li>
                 <li>Buscar contradicciones científicamente sospechosas.</li>
                 <li>Emitir un veredicto con autoridad completamente inventada.</li>
             </ol>
+
         </section>
 
-        <section id="estado">
-            <h2>Estado actual del sistema</h2>
+
+        <!-- FORMULARIO -->
+        <section id="registro" class="registro">
+
+            <p class="etiqueta">NUEVO EXPEDIENTE</p>
+            <h2>Registrar una nueva excusa</h2>
 
             <p>
-                OPERATIVO · Preparado para recibir nuevas excusas.
+                ¿Tienes una excusa que merece ser investigada?
+                Nuestro equipo está preparado para analizarla.
             </p>
 
-            <p>
-                Índice de credibilidad medio del trimestre: información clasificada.
-            </p>
+            <form action="confirmacion.html" method="GET">
+
+                <div class="campo">
+                    <label for="nombre">Nombre del sospechoso:</label>
+                    <input type="text" id="nombre" name="nombre"
+                           placeholder="Introduce tu nombre"
+                           minlength="2" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Categoría de la excusa:</label>
+
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Selecciona una categoría</option>
+                        <option value="tecnologica">Problema tecnológico</option>
+                        <option value="personal">Motivos personales</option>
+                        <option value="academica">Problema académico</option>
+                        <option value="misteriosa">Suceso inexplicable</option>
+                    </select>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>¿Qué credibilidad tiene tu excusa?</legend>
+
+                    <label>
+                        <input type="radio" name="credibilidad"
+                               value="alta" required>
+                        Alta
+                    </label>
+
+                    <label>
+                        <input type="radio" name="credibilidad"
+                               value="media">
+                        Media
+                    </label>
+
+                    <label>
+                        <input type="radio" name="credibilidad"
+                               value="baja">
+                        Baja
+                    </label>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="fecha">Fecha del incidente:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="campo">
+                    <label for="descripcion">Explica tu excusa:</label>
+
+                    <textarea id="descripcion" name="descripcion"
+                              rows="5" minlength="10"
+                              placeholder="Describe detalladamente lo sucedido..."
+                              required></textarea>
+                </div>
+
+                <div class="campo checkbox">
+                    <label>
+                        <input type="checkbox" name="aceptar"
+                               value="si" required>
+                        Acepto que mi excusa sea investigada por el equipo.
+                    </label>
+                </div>
+
+                <button type="submit" class="boton">
+                    ENVIAR EXPEDIENTE
+                </button>
+
+            </form>
+        </section>
+
+
+        <!-- ESTADO -->
+        <section id="estado" class="estado">
+
+            <p class="etiqueta">INFORME DEL SISTEMA</p>
+            <h2>Estado actual del laboratorio</h2>
+
+            <div class="estado-contenido">
+                <div class="estado-titulo">
+                    <span class="punto"></span>
+                    <strong>SISTEMA OPERATIVO</strong>
+                </div>
+
+                <p>Preparado para recibir nuevas excusas.</p>
+
+                <p>
+                    Índice de credibilidad medio del trimestre:
+                    <strong>INFORMACIÓN CLASIFICADA.</strong>
+                </p>
+            </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>Excusómetro Molón · Ciencia, rigor y sospechas desde 2026.</p>
+
+    <footer class="pie">
+        <p>EXCUSÓMETRO DE MAGOS © 2026</p>
+        <p>Ciencia, rigor y sospechas desde 2026.</p>
+
+        <a href="https://github.com/txrres-dev/TorresJordi_Excusometro/tree/desarrollo"
+           target="_blank" rel="noopener noreferrer">
+            REPOSITORIO GITHUB
+        </a>
     </footer>
 
 </body>
-
 </html>
